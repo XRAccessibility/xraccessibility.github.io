@@ -19,6 +19,10 @@ jobs:
 
       # Many publisher sites (ACM, IEEE, Medium, Unreal) block automated checks with 403 or 429.
       # Those codes are accepted so they don't flood the report; real dead links (404, 410, DNS errors) still fail.
+      # Two kinds of link are skipped, because they fail in the checker but work in a browser:
+      # - YouTube, which drops the checker's HTTP/2 connections. Check YouTube links by hand now and then.
+      # - this repository's own files on github.com, which GitHub sometimes answers with 503.
+      #   Those files are in the repository, so they can't go missing without anyone noticing.
       - name: Check links
         id: lychee
         uses: lycheeverse/lychee-action@v2
@@ -28,13 +32,27 @@ jobs:
             --max-retries 3
             --timeout 30
             --accept "200..=299,403,429"
+            --exclude "^https://(www\.)?youtube\.com/"
+            --exclude "^https://github\.com/XRAccessibility/xraccessibility\.github\.io/"
             README.md
           fail: false
 
-      - name: Open an issue listing broken links
+      # Reuse the open broken-link issue if there is one, so a new issue isn't opened every month.
+      - name: Find an open broken-link issue
+        id: existing
+        if: steps.lychee.outputs.exit_code != 0
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          number=$(gh issue list --repo "${{ github.repository }}" --label broken-link --state open \
+            --json number --jq '.[0].number // empty')
+          echo "number=$number" >> "$GITHUB_OUTPUT"
+
+      - name: Open or update an issue listing broken links
         if: steps.lychee.outputs.exit_code != 0
         uses: peter-evans/create-issue-from-file@v6
         with:
+          issue-number: ${{ steps.existing.outputs.number }}
           title: Broken links found by the monthly check
           content-filepath: ./lychee/out.md
           labels: broken-link

@@ -1,4 +1,4 @@
-<img src="https://imgur.com/IVfSfs9.png" alt="The XRAccessibility Project by the XR Association and XR Access">
+<img src="images/xraccessibility-project-banner.png" alt="The XRAccessibility Project by the XR Association and XR Access">
 
 # The XRAccessibility Project
 
@@ -20,6 +20,7 @@ If you're interested in joining ongoing discussions around XR accessibility, con
 
 ### Latest Additions
 
+* **12/11/26:** Added the [Android XR](#android-xr) section and Meta's accessibility checks for its store. Linked the MSF guidelines website and demos. Moved the page's images into this repository so they no longer depend on Imgur. Removed entries that were no longer maintained or weren't about accessibility, fixed the link to Epic's accessible design course, and noted when older toolkits were last updated.
 * **11/23/26:** Added the [Meta Quest](#meta-quest) section, Unity's accessibility module, Android's accessibility guide and an archived copy of the XRA Developers Guide. Corrected descriptions that no longer matched their pages, sourced the status of retired platforms, and removed general links that weren't about accessibility. Clarified the [license](#license).
 * **11/20/26:** Cleaned up the page. Fixed broken and moved links, removed duplicates, added [Resources for Designers](#resources-for-designers), marked retired platforms and tools, and set up a monthly automatic link check.
 * **12/22/25:** Added a number of resources, including the [Research](#research) section, and updated the page following the [XR Access Hibernation](https://xraccess.org/hibernation/) announcement.
@@ -48,7 +49,7 @@ If you're interested in joining ongoing discussions around XR accessibility, con
 
 <br />
 
-<a href="https://xra.org/research/xra-developers-guide-accessibility-and-inclusive-design/"><img src="https://i.imgur.com/ah6Zhbp.jpg" width="240" align="left" alt="XR Association Developers Guide"></a>[XRA’s Developers Guide, Chapter Three](https://xra.org/research/xra-developers-guide-accessibility-and-inclusive-design/)
+<a href="https://xra.org/research/xra-developers-guide-accessibility-and-inclusive-design/"><img src="images/xra-developers-guide.jpg" width="240" align="left" alt="XR Association Developers Guide"></a>[XRA’s Developers Guide, Chapter Three](https://xra.org/research/xra-developers-guide-accessibility-and-inclusive-design/)
 
 Chapter Three is an update to XRA’s Developers Guide, a starter guide for developers designing reality-expanding experiences. This standalone update, “Accessibility & Inclusive Design in Immersive Experiences,” offers a set of industry-backed best practices for developing accessible platforms that enhance experiences for all users, not just those with disabilities. If the link stops working, see this [archived PDF of Chapter Three from 2020](https://web.archive.org/web/20201101021421/https://xra.org/wp-content/uploads/2020/10/XRA_Developers-Guide_Chapter-3_Web_v3.pdf).
 
@@ -56,23 +57,23 @@ Chapter Three is an update to XRA’s Developers Guide, a starter guide for deve
 
 <a href="https://docs.google.com/document/d/1wRHflVnJhRqZh6IvVAbWZGm0qXrkcJ2RxdRNaQjsMdY/edit?usp=sharing"><img src="https://metaverse-standards.org/wp-content/uploads/accessibility-in-the-metaverse-banner.webp" width="240" align="left" alt="Accessibility in the Metaverse Working Group"></a>[MSF XR Accessibility Guidelines](https://docs.google.com/document/d/1wRHflVnJhRqZh6IvVAbWZGm0qXrkcJ2RxdRNaQjsMdY/edit?usp=sharing)
 
-The Metaverse Standards Forum (MSF) Accessibility Working Group is creating a set of accessibility criteria and examples that enable the auditing of XR applications for accessibility and support XR creators trying to make their work accessible. You can also see their main webpage here: [MSF Accessibility](https://metaverse-standards.org/domain-groups/accessibility-in-the-metaverse/)
+The Metaverse Standards Forum (MSF) Accessibility in the Metaverse Working Group is writing testable accessibility criteria for XR, with examples from real applications, so that XR apps can be audited and creators know what to aim for. The link above goes to the working document, which anyone can comment on. The [guidelines website](https://xr-accessibility.metaverse-standards.org/) is still being built, but it has draft interactive demos of some criteria, such as [Spatial Captions](https://xr-accessibility.metaverse-standards.org/demos/spatial-captions/). See also the [working group's page](https://metaverse-standards.org/domain-groups/accessibility-in-the-metaverse/).
 
 <br />
 
-<a href="https://web.archive.org/web/20241130052418/https://www.peatworks.org/inclusive-xr-toolkit/"><img src="https://i.imgur.com/FIpIrWf.jpg" width="240" align="left" alt="PEAT - Inclusive XR in the Workforce"></a>[PEAT - Inclusive XR in the Workforce](https://web.archive.org/web/20241204185424/https://www.peatworks.org/futureofwork/xr/inclusiveworkplacexr/)
+<a href="https://web.archive.org/web/20241130052418/https://www.peatworks.org/inclusive-xr-toolkit/"><img src="images/peat-inclusive-xr.jpg" width="240" align="left" alt="PEAT - Inclusive XR in the Workforce"></a>[PEAT - Inclusive XR in the Workforce](https://web.archive.org/web/20241204185424/https://www.peatworks.org/futureofwork/xr/inclusiveworkplacexr/)
 
 This resource will help anyone who wants to use immersive technologies in the workplace. Each section will help organizations to ensure the immersive technologies they adopt are accessible for all. (Note: This resource has been removed by the Department of Labor for unspecified reasons. The links point to archived copies on the Wayback Machine.)
 
 <br /><br />
 
-<a href="https://xraccess.org/resources/"><img src="https://i.imgur.com/AsdHsNl.jpg" alt="XR Access Resources page" width="240" align="left"></a>[XR Access Resources](https://xraccess.org/resources/)
+<a href="https://xraccess.org/resources/"><img src="images/xr-access-resources.jpg" alt="XR Access Resources page" width="240" align="left"></a>[XR Access Resources](https://xraccess.org/resources/)
 
 The XR Access Initiative, whose mission is to modernize, innovate, and expand XR technologies, products, content and assistive technologies by promoting inclusive design in a diverse community, has put together a list of resources representing a sample of other accessible XR projects, and resources to help ensure that XR is accessible to all. You can also view the [XR Access video library](https://www.youtube.com/channel/UC8VMhtn5L4ppRdyICbKvyXw) for a rich compilation of accessibility seminars and deep dives, and the [XR Access Symposium Reports](https://drive.google.com/drive/folders/1I8MPYaGaSfAHTWSnnFSr0YLuPbksYW7w?usp=sharing) for summaries of the Symposia.
 
 <br />
 
-<a href="https://www.youtube.com/channel/UCqhCc1b6Cq69eg-iYeVKOog"><img src="https://i.imgur.com/GD5TCHK.jpg" alt="A11yVR YouTube" width="240" align="left"></a>[A11yVR on YouTube](https://www.youtube.com/channel/UCqhCc1b6Cq69eg-iYeVKOog)
+<a href="https://www.youtube.com/channel/UCqhCc1b6Cq69eg-iYeVKOog"><img src="images/a11yvr-youtube.jpg" alt="A11yVR YouTube" width="240" align="left"></a>[A11yVR on YouTube](https://www.youtube.com/channel/UCqhCc1b6Cq69eg-iYeVKOog)
 
 This channel is a compilation of video presentations and recordings of meetups where people discuss accessibility in technology for people with disabilities that apply to XR/VR/AR.
 
@@ -135,7 +136,7 @@ A research tool that uses AI to describe VR scenes to blind and low vision peopl
 
 <br />
 
-<a href="https://dl.acm.org/doi/10.1145/3706370.3732894"><img src="https://i.imgur.com/QC0z0kF.jpeg" width="240" align="left" alt="Various gestures made while playing the ScOTT a gestural music instrument built with Lemmings."></a>[Lemmings: Creating Re-mappable Gestures For More Accessible Immersive Experiences](https://dl.acm.org/doi/10.1145/3706370.3732894)
+<a href="https://dl.acm.org/doi/10.1145/3706370.3732894"><img src="images/lemmings.jpg" width="240" align="left" alt="Various gestures made while playing the ScOTT a gestural music instrument built with Lemmings."></a>[Lemmings: Creating Re-mappable Gestures For More Accessible Immersive Experiences](https://dl.acm.org/doi/10.1145/3706370.3732894)
 
 This paper describes Lemmings, an in-development open source code library created by Justin Berry's team at Yale to enable custom gesture interactions for people with mobility disabilities. Watch the presentation at the 2025 XR Access Symposium here: [Lemmings - Making Immersive Media Accessible | Justin Berry](https://www.youtube.com/watch?v=h2eXGIxhnwo&t=6955s)
 
@@ -193,6 +194,7 @@ A two-week diary study in which 16 blind and low vision people used an app that 
 
 | Platform | Supported Devices |
 |---|---|
+| [Android XR](#android-xr) | Android XR headsets and glasses |
 | [ARCore](#arcore) | Android |
 | [ARKit](#arkit) | iOS |
 | [Meta Quest](#meta-quest) | Meta Quest headsets |
@@ -202,9 +204,14 @@ A two-week diary study in which 16 blind and low vision people used an app that 
 | [WebXR](#webxr) | Web browsers |
 | [Windows Mixed Reality](#windows-mixed-reality-toolkit) | Microsoft HoloLens, HoloLens 2 and Windows Mixed Reality headsets (all discontinued, see the note in that section) |
 
+### Android XR
+
+1. [Android XR design considerations](https://developer.android.com/design/ui/xr/guides/considerations) - Google's design advice for Android XR apps. Accessibility comes up throughout rather than in one section: one-handed alternatives to two-handed gestures, remappable controller buttons, and subtitles alongside spatial audio.
+2. [Android XR design foundations](https://developer.android.com/design/ui/xr/guides/foundations) - Covers input on Android XR, including letting people customize input methods and offering alternatives to eye tracking.
+
 ### ARCore
 
-<img src="https://i.imgur.com/uIX2kzO.png" alt="" width="220" align="right">
+<img src="images/arcore.png" alt="" width="220" align="right">
 
 1. [ARCore Home](https://developers.google.com/ar) - An overview of ARCore, Google's development toolkit for Android.
 2. [Build accessible apps](https://developer.android.com/guide/topics/ui/accessibility) - Android's general accessibility guide for developers. *Note: Not specific to AR.*
@@ -213,7 +220,7 @@ A two-week diary study in which 16 blind and low vision people used an app that 
 
 ### ARKit
 
-<img src="https://i.imgur.com/cYteoIH.png" alt="" width="220" align="right">
+<img src="images/arkit.png" alt="" width="220" align="right">
 
 1. [ARKit Home](https://developer.apple.com/augmented-reality/arkit/) - An overview of ARKit, Apple's development toolkit for iOS.
 2. [Apple’s ARKit Documentation](https://developer.apple.com/documentation/arkit) - Development details for ARKit.
@@ -224,10 +231,11 @@ A two-week diary study in which 16 blind and low vision people used an app that 
 
 1. [Accessibility features for Meta Quest](https://www.meta.com/help/quest/674999931400954/) - Meta's guide to the headset's built-in vision, hearing and mobility settings, including height adjustment, audio balance, color correction, text to speech and a screen reader.
 2. [Meta - Designing Accessible VR](https://developers.meta.com/vr/design/accessibility/) - Meta's accessibility guidelines for VR developers.
+3. [Meta Horizon Store Virtual Reality Checks (VRCs)](https://developers.meta.com/horizon/resources/publish-quest-req/) - The checks Meta applies to apps in its store. The accessibility section has nine checks, such as playing without audio, playing with one hand, and turning the view without moving your head. All nine are recommended, not required.
 
 ### Unity
 
-<img src="https://i.imgur.com/y194G1d.png" alt="" width="220" align="right">
+<img src="images/unity.png" alt="" width="220" align="right">
 
 1. [Unity Tutorials](https://learn.unity.com/) - Unity's suite of tutorials. Look for the "XR Development" category.
 
@@ -249,38 +257,36 @@ A two-week diary study in which 16 blind and low vision people used an app that 
 
 10. [GingerVR: An Open Source Repository of Cybersickness Reduction Techniques for Unity](https://ieeexplore.ieee.org/document/9090447) - A paper and plugin package by Samuel Ang and John Quarles including techniques for reducing simulator sickness.
 
-11. [InteractML](https://interactml.com/) - InteractML brings machine learning visual scripting to Unity, empowering game creators to develop novel gameplay mechanics and control schemes without writing code.
+11. [InteractML](https://interactml.com/) - InteractML brings machine learning visual scripting to Unity, empowering game creators to develop novel gameplay mechanics and control schemes without writing code. *Note: Released as an alpha. Its code was last updated in 2024.*
 
 12. [VR Accessibility SDK (Vision)](https://github.com/JustinMorera/VR-Accessibility-SDK) - This toolkit from students at the University of Central Florida features a streamlined set of tools for creating and displaying descriptive text for 3D objects. See also their [design document](https://docs.google.com/document/d/1iIMhPhmA_C5i53ML8hKiUYkyaDVStBKlHXCT8wYiS-E/edit?tab=t.0#heading=h.byux7erzq00h) and [demonstration video](https://www.youtube.com/watch?v=6jOx0Ex7318).
 
 #### Prototype for the People projects
 
-The following solutions were developed as part of XR Access' [Prototype for the People](https://xraccess.org/workstreams/prototype-for-the-people/) program, encouraging open-source development of accessibility code.
+The following solutions were developed as part of XR Access' [Prototype for the People](https://xraccess.org/workstreams/prototype-for-the-people/) program, encouraging open-source development of accessibility code. *Note: Chirp Captions, the Locomotion Accessibility Toolkit and the Vision Accessibility Toolkit were last updated in 2023.*
 
 | Preview | Solution |
 |---|---|
-| <img src="https://i.imgur.com/Cm0y9PK.png" alt="Chirp Caption System for Unity XR"> | [Chirp Captions](https://github.com/XR-Access-Initiative/chirp-captions) <br /><br /> An open-source captions solution for Unity. Offers a means of implementing pre-written captions across multiple speakers, with options for font, etc. Developed by Savio Menifer. |
-| <img src="https://i.imgur.com/srHnBf3.gif" alt="Locomotion accessibility tool preview shows controller legend"> | [Locomotion Accessibility Toolkit](https://github.com/XR-Access-Initiative/Locomotion-Accessibility-Toolkit) <br /><br /> An open-source toolkit featuring multiple modes of locomotion such as teleportation, smooth locomotion, and snap turning. Developed by Shivam Sharma. |
-| <img src="https://i.imgur.com/O66t3eM.gif" alt="Vision accessibility toolkit preview shows brightness adjustment in VR scene"> | [Vision Accessibility Toolkit](https://github.com/XR-Access-Initiative/Vision-Accessibility-Toolkit) <br /><br /> An open-source toolkit enabling the adjustment of visual settings like brightness, contrast, and hue. Developed by Yuvraj Kadale. |
-| <img src="https://i.imgur.com/DYOHhnm.png" alt="VERA Locomotion Accessibility Toolkit shows a menu allowing user to navigate in VR with switch controls."> | [VERA Locomotion Accessibility Toolkit](https://github.com/CoreyClements1/VERA_SD) <br /><br /> This open source toolkit, developed at UCF in collaboration with the VERA project, enables locomotion and interaction via menus designed for switch inputs. This enables people with severe motor disabilities to interact with VR. See their [VERA Locomotion YouTube Video](https://www.youtube.com/watch?v=ZX9FqlIL7lw&ab_channel=CristianMerino) for details. *Note: This repository is an unsupported archive. Its README says work continues in the [VERA](https://vera.research.ucf.edu/) tools.* |
+| <img src="images/chirp-captions.png" alt="Chirp Caption System for Unity XR"> | [Chirp Captions](https://github.com/XR-Access-Initiative/chirp-captions) <br /><br /> An open-source captions solution for Unity. Offers a means of implementing pre-written captions across multiple speakers, with options for font, etc. Developed by Savio Menifer. |
+| <img src="images/locomotion-accessibility-toolkit.gif" alt="Locomotion accessibility tool preview shows controller legend"> | [Locomotion Accessibility Toolkit](https://github.com/XR-Access-Initiative/Locomotion-Accessibility-Toolkit) <br /><br /> An open-source toolkit featuring multiple modes of locomotion such as teleportation, smooth locomotion, and snap turning. Developed by Shivam Sharma. |
+| <img src="images/vision-accessibility-toolkit.gif" alt="Vision accessibility toolkit preview shows brightness adjustment in VR scene"> | [Vision Accessibility Toolkit](https://github.com/XR-Access-Initiative/Vision-Accessibility-Toolkit) <br /><br /> An open-source toolkit enabling the adjustment of visual settings like brightness, contrast, and hue. Developed by Yuvraj Kadale. |
+| <img src="images/vera-locomotion-toolkit.png" alt="VERA Locomotion Accessibility Toolkit shows a menu allowing user to navigate in VR with switch controls."> | [VERA Locomotion Accessibility Toolkit](https://github.com/CoreyClements1/VERA_SD) <br /><br /> This open source toolkit, developed at UCF in collaboration with the VERA project, enables locomotion and interaction via menus designed for switch inputs. This enables people with severe motor disabilities to interact with VR. See their [VERA Locomotion YouTube Video](https://www.youtube.com/watch?v=ZX9FqlIL7lw&ab_channel=CristianMerino) for details. *Note: This repository is an unsupported archive. Its README says work continues in the [VERA](https://vera.research.ucf.edu/) tools.* |
 
 ### Unreal Engine
 
-<img src="https://i.imgur.com/8CGPfDT.png" alt="" width="220" align="right">
+<img src="images/unreal-engine.png" alt="" width="220" align="right">
 
 1. [Developing for XR Experiences in Unreal Engine](https://dev.epicgames.com/documentation/en-us/unreal-engine/developing-for-xr-experiences-in-unreal-engine) - Epic's hub for Unreal's XR documentation, including setup, input, UI and performance.
 
-2. [Introduction to Accessible Design with Unreal Engine](https://www.unrealengine.com/en-US/onlinelearning-courses/introduction-to-accessible-design-with-unreal-engine) - A tutorial course on how to develop accessible applications using Unreal.
+2. [Accessible Design with Unreal Engine](https://dev.epicgames.com/community/learning/courses/7M1/accessible-design-with-unreal-engine) - A free 43-minute course from Epic on subtitles, color vision settings and accessible user interfaces in Unreal. *Note: Made for Unreal Engine 4.26 and last updated in 2022.*
 
-3. [Accessible Realities](http://accessiblerealities.com/blog/) - A project by Zohar Gan to implement a number of accessible behaviors in XR using Unreal Engine.
-
-4. [Unreal Engine Accessibility Toolkit](https://www.fab.com/listings/86b3b74f-7d8c-4ce3-9803-5d692ff124a4) - A toolkit designed to empower developers to make their projects accessible to a wider audience. (Not specific to XR.)
+3. [Unreal Engine Accessibility Toolkit](https://www.fab.com/listings/86b3b74f-7d8c-4ce3-9803-5d692ff124a4) - A toolkit designed to empower developers to make their projects accessible to a wider audience. (Not specific to XR.)
 
 <br clear="right" />
 
 ### Vision Pro
 
-<img src="https://i.imgur.com/UpZdSml.png" alt="" width="220" align="right">
+<img src="images/vision-pro.png" alt="" width="220" align="right">
 
 1. [Vision Pro Accessibility User Guide](https://support.apple.com/guide/apple-vision-pro/get-started-with-accessibility-features-tan426c48bdc/visionos) - An overview of Vision Pro's accessibility settings and how to enable them. You can also reference this [detailed walkthrough by Brian Tong](https://www.youtube.com/watch?v=b-GLz_VMCe4&ab_channel=BrianTong).
 2. [Get Started with visionOS](https://developer.apple.com/visionos/get-started/) - Apple's starting point for building Vision Pro apps, including an "Embrace inclusion" section on accessibility labels, navigation and captions.
@@ -292,7 +298,7 @@ The following solutions were developed as part of XR Access' [Prototype for the 
 
 ### WebXR
 
-<img src="https://i.imgur.com/z3V0zFW.png" alt="" width="220" align="right">
+<img src="images/webxr.png" alt="" width="220" align="right">
 
 1. [WebXR home](https://immersiveweb.dev/) - An overview of WebXR, an API that enables web browsers access to input and output capabilities of XR devices.
 
@@ -300,19 +306,17 @@ The following solutions were developed as part of XR Access' [Prototype for the 
 
 3. [Accessibility Considerations for the WebXR Device API](https://github.com/immersive-web/webxr/blob/7e8bd897a961ca703e55144e0c1415d95b12074c/accessibility-considerations-explainer.md) - Accessibility considerations for WebXR, as released by the Immersive Web W3C group.
 
-4. [A-Frame](https://aframe.io/) - A web framework for building XR experiences using HTML. See also: [City Builder](https://github.com/kfarr/aframe-city-builder), [Leap Motion Hands](https://github.com/openleap/aframe-leap-hands), [A-Frame GUI](https://github.com/rdub80/aframe-gui), [A-Frame Super Hands](https://github.com/c-frame/aframe-super-hands-component), and [A-Frame Motion Capture Components](https://github.com/dmarcos/aframe-motion-capture-components).
+4. [A-Frame](https://aframe.io/) - A web framework for building XR experiences using HTML.
 
 5. [AccessibleLocomotionWebXR](https://github.com/rdub80/aframe-binary-controls) - An A-Frame component developed by Roland Dubois that enables quadriplegic users to navigate WebVR spaces with binary input (sip-and-puff or other assistive technology) for an augmented locomotion interface.
 
-6. [Aframe Meetup NYC](https://roland-dubois.github.io/aframe-meetup-nyc/) - An archive of A-Frame prototypes from the NYC A-Frame Meetup.
-
-7. [Interacting with Objects in an Inclusive Virtual Environment](https://equalentry.com/interacting-with-objects-in-an-inclusive-virtual-environment/) - An experiment in creating 3D object text alternatives using WebXR.
+6. [Interacting with Objects in an Inclusive Virtual Environment](https://equalentry.com/interacting-with-objects-in-an-inclusive-virtual-environment/) - An experiment in creating 3D object text alternatives using WebXR.
 
 <br clear="right" />
 
 ### Windows Mixed Reality Toolkit
 
-<img src="https://i.imgur.com/o3QPbFq.png" alt="" width="200" align="right">
+<img src="images/windows-mixed-reality.png" alt="" width="200" align="right">
 
 *Note: Windows Mixed Reality was [removed from Windows 11 in version 24H2](https://learn.microsoft.com/en-us/windows/whats-new/removed-features), and Microsoft [stopped making HoloLens 2 in 2024](https://roadtovr.com/microsoft-hololens-2-discontinued-support-2027-hololens-3/), with critical security updates through 2027. These resources are kept for reference.*
 
@@ -341,13 +345,11 @@ The following solutions were developed as part of XR Access' [Prototype for the 
 
 ### Development Tools
 
-1. [Osprey](https://github.com/osprey-voice/osprey) - An open-source, cross-platform voice typing program that allows you to use your computer and type with your voice. It can be used for coding, web browsing, dictating, or any other keyboard driven task.
+1. [WalkinVRDriver](https://www.walkinvrdriver.com/) - Software for SteamVR that offers accessibility features to people with disabilities, such as co-piloting, virtual motion and rotation, and Kinect-based controller replacement.
 
-2. [WalkinVRDriver](https://www.walkinvrdriver.com/) - Software for SteamVR that offers accessibility features to people with disabilities, such as co-piloting, virtual motion and rotation, and Kinect-based controller replacement.
+2. [Quha Zono](https://www.quha.com/products/quha-zono/) - A gyroscopic, head-based mouse designed for people with motor disabilities. Its successor is the Quha Zono 2.
 
-3. [Quha Zono](https://www.quha.com/products/quha-zono/) - A gyroscopic, head-based mouse designed for people with motor disabilities. Its successor is the Quha Zono 2.
-
-4. [EarSwitch](https://www.earswitch.co.uk/) - A switch operated by tensing a small muscle in the ear, for hands-free control.
+3. [EarSwitch](https://www.earswitch.co.uk/) - A switch operated by tensing a small muscle in the ear, for hands-free control.
 
 <br />
 
@@ -379,29 +381,27 @@ Some organizations that may be able to support user testing by people with disab
 
 2. [Accessible Mixed Reality Project](https://www.microsoft.com/en-us/research/project/accessible-mixed-realityanast/) - A collection of research on how to design mixed reality (including AR and VR) so that they are usable by and useful to people of all abilities.
 
-3. [Gaze-Detection](https://github.com/charliegerard/gaze-detection) - A JavaScript machine learning library for creating gaze-controlled experiences.
+3. [Wearable Interactions for Users with Motor Impairments](https://drive.google.com/file/d/1Gg7RL25fTNqrLl941SwgyIxe7OHZKaRM/view) - A systematic literature review of wearable interactions. Useful for determining which wearables and motions are accessible for people with motor impairments. Also see [video.](https://www.youtube.com/watch?v=TzhLGH5ilLo&ab_channel=ACMSIGACCESS)
 
-4. [Wearable Interactions for Users with Motor Impairments](https://drive.google.com/file/d/1Gg7RL25fTNqrLl941SwgyIxe7OHZKaRM/view) - A systematic literature review of wearable interactions. Useful for determining which wearables and motions are accessible for people with motor impairments. Also see [video.](https://www.youtube.com/watch?v=TzhLGH5ilLo&ab_channel=ACMSIGACCESS)
+4. [Equal Entry AR/VR/XR Articles](https://equalentry.com/category/ar-vr-xr/) - A collection of articles from Equal Entry about XR accessibility.
 
-5. [Equal Entry AR/VR/XR Articles](https://equalentry.com/category/ar-vr-xr/) - A collection of articles from Equal Entry about XR accessibility.
+5. [The Last of Us Part II Accessibility Settings](https://www.playstation.com/en-us/games/the-last-of-us-part-ii/accessibility/) - A comprehensive set of accessibility features in Naughty Dog's third-person action game, The Last Of Us Part II. Not in XR but highly relevant for navigating in 3D environments.
 
-6. [The Last of Us Part II Accessibility Settings](https://www.playstation.com/en-us/games/the-last-of-us-part-ii/accessibility/) - A comprehensive set of accessibility features in Naughty Dog's third-person action game, The Last Of Us Part II. Not in XR but highly relevant for navigating in 3D environments.
+6. [VR Chat Speech to Text](https://vrcstt.com/specs/) - A speech-to-text program for VR Chat and other programs that allows you to caption your speech by giving your avatar a speech bubble.
 
-7. [VR Chat Speech to Text](https://vrcstt.com/specs/) - A speech-to-text program for VR Chat and other programs that allows you to caption your speech by giving your avatar a speech bubble.
+7. [SubLynk](https://devpost.com/software/sublynk) - Developed at MIT Reality Hack 2024, Sublynk is an AR Quest3 App that displays subtitles (English & Signed Exact English) over the head of a speaker in real time.
 
-8. [SubLynk](https://devpost.com/software/sublynk) - Developed at MIT Reality Hack 2024, Sublynk is an AR Quest3 App that displays subtitles (English & Signed Exact English) over the head of a speaker in real time.
+8. [Sign Language Mocap Archive](https://github.com/StudioGalt/Sign-Language-Mocap-Archive) - An open source archive of motion-captured recordings of American Sign Language compiled by Studio Galt, including avatar-based playback.
 
-9. [Sign Language Mocap Archive](https://github.com/StudioGalt/Sign-Language-Mocap-Archive) - An open source archive of motion-captured recordings of American Sign Language compiled by Studio Galt, including avatar-based playback.
+9. [USD Accessibility Schema (Prototype)](https://github.com/dgovil/USD-proposals/blob/accessibility/proposals/accessibility/README.md) - Proposed accessibility schema for the USD format for large 3D content.
 
-10. [USD Accessibility Schema (Prototype)](https://github.com/dgovil/USD-proposals/blob/accessibility/proposals/accessibility/README.md) - Proposed accessibility schema for the USD format for large 3D content.
-
-11. [Dagstuhl 2024 Zotero](https://www.zotero.org/groups/5654291/accessiblexr-dagstuhl2024) - A collection of XR accessibility research curated at the 2024 Dagstuhl Schloss seminar on XR Accessibility.
+10. [Dagstuhl 2024 Zotero](https://www.zotero.org/groups/5654291/accessiblexr-dagstuhl2024) - A collection of XR accessibility research curated at the 2024 Dagstuhl Schloss seminar on XR Accessibility.
 
 <br />
 
 ---
 
-*Last reviewed: November 2026. Links are checked automatically every month. Spot something out of date? [Let us know](https://github.com/XRAccessibility/xraccessibility.github.io/issues/new/choose).*
+*Last reviewed: December 2026. Links are checked automatically every month. Spot something out of date? [Let us know](https://github.com/XRAccessibility/xraccessibility.github.io/issues/new/choose).*
 
 The organizers would like to thank [Allison Cassels](https://allisoncassels.com/) for her support in improving the design of this page.
 
